@@ -1,4 +1,6 @@
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
+// ignore: deprecated_member_use
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_svg/svg.dart';

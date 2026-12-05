@@ -1,6 +1,7 @@
 import 'dart:math';
 import 'dart:ui';
 
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:pretty_animated_text/pretty_animated_text.dart';

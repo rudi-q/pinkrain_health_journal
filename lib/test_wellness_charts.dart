@@ -1,3 +1,4 @@
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'features/wellness/presentation/components/mood_trend_chart.dart';
 import 'features/wellness/presentation/components/correlation_analysis.dart';
